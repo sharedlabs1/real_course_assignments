@@ -1,5 +1,20 @@
 # CNN, RNN, LSTM Concepts
 
+## Objective
+Explore Convolutional Neural Networks (CNNs), Recurrent Neural Networks (RNNs), and Long Short-Term Memory (LSTM) networks for image and sequence data.
+
+## Case Study
+You are developing models for image and text classification for an e-commerce platform.
+
+## Dataset to be Used
+- CIFAR-10 (for CNN)
+- IMDB Reviews (for RNN/LSTM)
+
+## Where to Write Code
+Write all your code in the provided notebook: `assignment_08_cnn_rnn_lstm.ipynb`. Follow the instructions in each cell and ensure your code is well-documented and organized.
+
+---
+
 **Module:** Module 2: Deep Learning Architectures  
 **Difficulty:** Advanced  
 **Estimated Hours:** 14  

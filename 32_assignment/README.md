@@ -1,5 +1,19 @@
 # CUDA, cuDNN, TensorRT (Intro + Optional Lab)
 
+## Objective
+Learn to optimize deep learning inference using CUDA, cuDNN, and TensorRT for high-performance AI workloads.
+
+## Case Study
+You are an AI infrastructure engineer at a robotics company. Your task is to accelerate model inference for real-time robotics applications using GPU optimization libraries.
+
+## Dataset to be Used
+- Benchmark datasets and model configs (provided in the notebook)
+
+## Where to Write Code
+Write all your code in the provided notebook: `assignment_32_cuda_tensorrt.ipynb`. Follow the instructions in each cell and ensure your code is well-documented and organized.
+
+---
+
 **Module:** Module 8: Advanced Infrastructure  
 **Difficulty:** Expert  
 **Estimated Hours:** 18  

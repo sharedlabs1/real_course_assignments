@@ -1,5 +1,19 @@
 # Build CNN/LSTM Classifier + Loss Comparison
 
+## Objective
+Build a hybrid classifier using CNN and LSTM architectures for image and sequence classification tasks.
+
+## Case Study
+You are building a hybrid model for classifying sequences of images (e.g., video frames) for a security system.
+
+## Dataset to be Used
+- Custom dataset (images & sequences) or available datasets
+
+## Where to Write Code
+Write all your code in the provided notebook: `assignment_10_cnn_lstm_classifier.ipynb`. Follow the instructions in each cell and ensure your code is well-documented and organized.
+
+---
+
 **Module:** Module 2: Deep Learning Architectures  
 **Difficulty:** Advanced  
 **Estimated Hours:** 16  

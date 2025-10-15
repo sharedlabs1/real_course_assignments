@@ -1,5 +1,19 @@
 # ML Foundations: Types, Use Cases, Metrics
 
+## Objective
+Understand the basics of machine learning, including supervised and unsupervised learning, and key evaluation metrics.
+
+## Case Study
+You are a data scientist at a healthcare startup. The company wants to automate the process of classifying flower species from measurements. Your task is to build a machine learning model that can accurately classify Iris species using the provided dataset.
+
+## Dataset to be Used
+- Iris Dataset (UCI Machine Learning Repository)
+
+## Where to Write Code
+Write all your code in the provided notebook: `assignment_01_ml_foundations.ipynb`. Follow the instructions in each cell and ensure your code is well-documented and organized.
+
+---
+
 **Module:** Module 1: ML Foundations  
 **Difficulty:** Beginner  
 **Estimated Hours:** 8  

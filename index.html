@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Assessments Overview</title>
+  <link href="https://fonts.googleapis.com/css?family=Roboto:400,700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: #f7f9fa;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: linear-gradient(90deg, #4f8cff 0%, #6ed6ff 100%);
+      color: #fff;
+      padding: 2rem 1rem 1rem 1rem;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      font-weight: 700;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 2rem;
+    }
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+      padding: 2rem 1.5rem 1.5rem 1.5rem;
+      transition: box-shadow 0.2s;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card:hover {
+      box-shadow: 0 8px 32px rgba(79,140,255,0.15);
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.3rem;
+      color: #4f8cff;
+    }
+    .meta {
+      font-size: 0.95rem;
+      color: #555;
+      margin-bottom: 0.5rem;
+    }
+    .topics {
+      margin: 0.5rem 0 1rem 0;
+      font-size: 0.98rem;
+      color: #333;
+    }
+    .assets {
+      margin: 1rem 0;
+      font-size: 0.95rem;
+      color: #222;
+    }
+    .actions {
+      margin-top: auto;
+      display: flex;
+      gap: 1rem;
+    }
+    .btn {
+      background: #4f8cff;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 0.5rem 1.2rem;
+      font-size: 1rem;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .btn:hover {
+      background: #3570d4;
+    }
+    .dataset {
+      background: #eaf4ff;
+      color: #3570d4;
+      border-radius: 6px;
+      padding: 0.2rem 0.7rem;
+      font-size: 0.95rem;
+      display: inline-block;
+      margin-bottom: 0.7rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+  <h1>Course Assessments Overview</h1>
+  <p>Browse all assessments, objectives, datasets, and assets. Click any card to view details.</p>
+  </header>
+  <div class="container">
+    <div class="grid">
+      <!-- Assessment Cards Start -->
+      <!-- Assignment 01 -->
+      <div class="card" onclick="showModal('01_assignment/README.md')">
+        <h2>ML Foundations: Types, Use Cases, Metrics</h2>
+        <div class="meta">Module 1 | Beginner | 8 hours | 100 points</div>
+        <div class="dataset">Dataset: Iris Dataset (UCI)</div>
+        <div class="topics">Topics: supervised learning, unsupervised learning, metrics, use cases</div>
+        <div class="assets">
+          <strong>Assets:</strong>
+          <ul>
+            <li><span class="btn">View README</span></li>
+            <li><a href="01_assignment/test_cases/auto_grader.py" class="btn" target="_blank">Auto-Grader</a></li>
+          </ul>
+        </div>
+      </div>
+      <!-- Assignment 02 -->
+      <div class="card" onclick="showModal('02_assignment/README.md')">
+        <h2>Scikit-learn: Preprocessing + Modeling</h2>
+        <div class="meta">Module 1 | Beginner | 10 hours | 100 points</div>
+        <div class="dataset">Dataset: Wine Dataset (scikit-learn)</div>
+        <div class="topics">Topics: preprocessing, feature engineering, pipelines, model selection</div>
+        <div class="assets">
+          <strong>Assets:</strong>
+          <ul>
+            <li><span class="btn">View README</span></li>
+            <li><a href="02_assignment/test_cases/auto_grader.py" class="btn" target="_blank">Auto-Grader</a></li>
+          </ul>
+        </div>
+      </div>
+      <!-- Assignment 03 -->
+      <div class="card" onclick="showModal('03_assignment/README.md')">
+        <h2>Neural Network Basics, Forward Propagation</h2>
+        <div class="meta">Module 1 | Intermediate | 10 hours | 100 points</div>
+        <div class="dataset">Dataset: Synthetic XOR Dataset</div>
+        <div class="topics">Topics: perceptron, forward propagation, activation functions, network architecture</div>
+        <div class="assets">
+          <strong>Assets:</strong>
+          <ul>
+            <li><span class="btn">View README</span></li>
+            <li><a href="03_assignment/test_cases/auto_grader.py" class="btn" target="_blank">Auto-Grader</a></li>
+          </ul>
+        </div>
+      </div>
+      <!-- Assignment 04 -->
+      <div class="card" onclick="showModal('04_assignment/README.md')">
+        <h2>Backpropagation, Loss Functions, Optimizers</h2>
+        <div class="meta">Module 1 | Intermediate | 12 hours | 100 points</div>
+        <div class="dataset">Dataset: Custom small dataset</div>
+        <div class="topics">Topics: backpropagation, gradient descent, loss functions, optimization</div>
+        <div class="assets">
+          <strong>Assets:</strong>
+          <ul>
+            <li><span class="btn">View README</span></li>
+            <li><a href="04_assignment/test_cases/auto_grader.py" class="btn" target="_blank">Auto-Grader</a></li>
+          </ul>
+        </div>
+      </div>
+      <!-- Assignment 05 -->
+      <div class="card" onclick="showModal('05_assignment/README.md')">
+        <h2>MLP using PyTorch/Keras + Autograd</h2>
+        <div class="meta">Module 1 | Intermediate | 12 hours | 100 points</div>
+        <div class="dataset">Dataset: MNIST (PyTorch built-in)</div>
+        <div class="topics">Topics: pytorch, keras, autograd, deep learning frameworks</div>
+        <div class="assets">
+          <strong>Assets:</strong>
+          <ul>
+            <li><span class="btn">View README</span></li>
+            <li><a href="05_assignment/test_cases/auto_grader.py" class="btn" target="_blank">Auto-Grader</a></li>
+          </ul>
+        </div>
+      </div>
+      <!-- Assignment 06 -->
+      <div class="card" onclick="showModal('06_assignment/README.md')">
+        <h2>Overfitting/Underfitting + Evaluation Metrics</h2>
+        <div class="meta">Module 1 | Intermediate | 10 hours | 100 points</div>
+        <div class="dataset">Dataset: Boston Housing Dataset (scikit-learn)</div>
+        <div class="topics">Topics: overfitting, regularization, cross-validation, evaluation</div>
+        <div class="assets">
+          <strong>Assets:</strong>
+          <ul>
+            <li><span class="btn">View README</span></li>
+            <li><a href="06_assignment/test_cases/auto_grader.py" class="btn" target="_blank">Auto-Grader</a></li>
+          </ul>
+        </div>
+      </div>
+      <!-- Assignment 07 -->
+      <div class="card" onclick="showModal('07_assignment/README.md')">
+        <h2>Mini Project: Train ML & DL models + compare</h2>
+        <div class="meta">Module 1 | Intermediate | 14 hours | 120 points</div>
+        <div class="dataset">Dataset: Fashion-MNIST</div>
+        <div class="topics">Topics: model comparison, project, analysis, reporting</div>
+        <div class="assets">
+          <strong>Assets:</strong>
+          <ul>
+            <li><span class="btn">View README</span></li>
+            <li><a href="07_assignment/test_cases/auto_grader.py" class="btn" target="_blank">Auto-Grader</a></li>
+          </ul>
+        </div>
+      </div>
+      <!-- Assignment 08 -->
+      <div class="card" onclick="showModal('08_assignment/README.md')">
+        <h2>CNN, RNN, LSTM Concepts</h2>
+        <div class="meta">Module 2 | Advanced | 14 hours | 110 points</div>
+        <div class="dataset">Dataset: CIFAR-10, IMDB Reviews</div>
+        <div class="topics">Topics: cnn, rnn, lstm, sequence modeling</div>
+        <div class="assets">
+          <strong>Assets:</strong>
+          <ul>
+            <li><span class="btn">View README</span></li>
+            <li><a href="08_assignment/test_cases/auto_grader.py" class="btn" target="_blank">Auto-Grader</a></li>
+          </ul>
+        </div>
+      </div>
+      <!-- Assignment 09 -->
+      <div class="card" onclick="showModal('09_assignment/README.md')">
+        <h2>DL Optimizers & Hyperparameter Tuning</h2>
+        <div class="meta">Module 2 | Advanced | 12 hours | 100 points</div>
+        <div class="dataset">Dataset: MNIST or CIFAR-10</div>
+        <div class="topics">Topics: optimizers, hyperparameters, tuning, performance</div>
+        <div class="assets">
+          <strong>Assets:</strong>
+          <ul>
+            <li><span class="btn">View README</span></li>
+            <li><a href="09_assignment/test_cases/auto_grader.py" class="btn" target="_blank">Auto-Grader</a></li>
+          </ul>
+        </div>
+      </div>
+      <!-- Assignment 10 -->
+      <div class="card" onclick="showModal('10_assignment/README.md')">
+        <h2>Build CNN/LSTM Classifier + Loss Comparison</h2>
+        <div class="meta">Module 2 | Advanced | 16 hours | 120 points</div>
+        <div class="dataset">Dataset: Custom images & sequences</div>
+        <div class="topics">Topics: implementation, classification, loss functions, comparison</div>
+        <div class="assets">
+          <strong>Assets:</strong>
+          <ul>
+            <li><span class="btn">View README</span></li>
+            <li><a href="10_assignment/test_cases/auto_grader.py" class="btn" target="_blank">Auto-Grader</a></li>
+          </ul>
+        </div>
+      </div>
+  <!-- Assessment Cards End -->
+    </div>
+  </div>
+  <!-- Modal for README -->
+  <div id="readmeModal" style="display:none;position:fixed;top:0;left:0;width:100vw;height:100vh;background:rgba(0,0,0,0.5);z-index:1000;align-items:center;justify-content:center;">
+    <div style="background:#fff;border-radius:12px;max-width:700px;width:90vw;max-height:80vh;overflow:auto;padding:2rem;position:relative;box-shadow:0 8px 32px rgba(79,140,255,0.15);">
+      <button onclick="closeModal()" style="position:absolute;top:1rem;right:1rem;background:#4f8cff;color:#fff;border:none;border-radius:6px;padding:0.3rem 0.8rem;font-size:1rem;cursor:pointer;">Close</button>
+      <pre id="readmeContent" style="white-space:pre-wrap;font-family:inherit;font-size:1rem;color:#222;"></pre>
+    </div>
+  </div>
+<script>
+function showModal(readmePath) {
+  fetch(readmePath)
+    .then(response => response.text())
+    .then(text => {
+      document.getElementById('readmeContent').textContent = text;
+      document.getElementById('readmeModal').style.display = 'flex';
+    });
+}
+function closeModal() {
+  document.getElementById('readmeModal').style.display = 'none';
+}
+</script>
+</body>
+</html>

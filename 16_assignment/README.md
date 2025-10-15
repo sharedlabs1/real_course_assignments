@@ -1,5 +1,19 @@
 # Cleaning Real-World Logs, Tokenization
 
+## Objective
+Develop skills in cleaning and preprocessing real-world log data for analysis.
+
+## Case Study
+You are a data engineer at a cloud services provider. Your task is to clean and preprocess server log files to extract meaningful insights and prepare the data for further analysis.
+
+## Dataset to be Used
+- Real-world server log files (provided in the notebook)
+
+## Where to Write Code
+Write all your code in the provided notebook: `assignment_16_data_cleaning.ipynb`. Follow the instructions in each cell and ensure your code is well-documented and organized.
+
+---
+
 **Module:** Module 4: Data Engineering & LLMs  
 **Difficulty:** Intermediate  
 **Estimated Hours:** 10  

@@ -1,5 +1,19 @@
 # Agent Coordination + Container
 
+## Objective
+Coordinate agents in distributed systems using containerization for scalable infrastructure.
+
+## Case Study
+You are an infrastructure engineer at a telecom company. Your task is to design a system where agents communicate and coordinate tasks using containers.
+
+## Dataset to be Used
+- Distributed system logs and agent configs (provided in the notebook)
+
+## Where to Write Code
+Write all your code in the provided notebook: `assignment_30_agent_coordination.ipynb`. Follow the instructions in each cell and ensure your code is well-documented and organized.
+
+---
+
 **Module:** Module 8: Advanced Infrastructure  
 **Difficulty:** Expert  
 **Estimated Hours:** 16  

@@ -1,5 +1,19 @@
 # MCP: Block Design, FastAPI + Context Models
 
+## Objective
+Design and implement Model Context Protocol (MCP) blocks using FastAPI and context models for scalable AI systems.
+
+## Case Study
+You are a backend engineer at an AI platform company. Your task is to build modular MCP blocks that interact via FastAPI and manage context for various AI services.
+
+## Dataset to be Used
+- Sample context data and API payloads (provided in the notebook)
+
+## Where to Write Code
+Write all your code in the provided notebook: `assignment_33_mcp_design.ipynb`. Follow the instructions in each cell and ensure your code is well-documented and organized.
+
+---
+
 **Module:** Module 8: Advanced Infrastructure  
 **Difficulty:** Expert  
 **Estimated Hours:** 20  
