@@ -1,0 +1,113 @@
+{
+  "assignment_id": "20_capstone_day1",
+  "title": "CAPSTONE 1: Custom Chat Assistant (Day 1)",
+  "description": "Comprehensive assignment covering capstone, chat assistant, integration, architecture",
+  "course": "Machine Learning Specialization",
+  "module": "Module 5: Model Deployment & Capstone",
+  "difficulty": "Expert",
+  "estimated_hours": 20,
+  "due_date": "2025-04-30T23:59:59Z",
+  "total_points": 150,
+  "learning_objectives": [
+    "Master capstone",
+    "Master chat assistant",
+    "Master integration",
+    "Apply theoretical knowledge to practical problems",
+    "Develop production-ready implementations",
+    "Analyze and optimize performance"
+  ],
+  "datasets": [
+    {
+      "name": "20_capstone_day1_primary",
+      "path": "../datasets/20_capstone_day1_data.csv",
+      "description": "Primary dataset for CAPSTONE 1: Custom Chat Assistant (Day 1)"
+    }
+  ],
+  "required_libraries": [
+    "pandas>=1.3.0",
+    "numpy>=1.21.0",
+    "scikit-learn>=1.0.0",
+    "matplotlib>=3.4.0"
+  ],
+  "grading_criteria": {
+    "architecture": {
+      "weight": 25,
+      "tests": {
+        "system_design": 15,
+        "scalability": 10
+      }
+    },
+    "implementation": {
+      "weight": 40,
+      "tests": {
+        "complex_implementation": 25,
+        "performance": 15
+      }
+    },
+    "innovation": {
+      "weight": 20,
+      "tests": {
+        "novel_approaches": 12,
+        "optimization": 8
+      }
+    },
+    "deployment": {
+      "weight": 15,
+      "tests": {
+        "production_deployment": 15
+      }
+    }
+  },
+  "auto_grader_config": {
+    "test_functions": [
+      "test_capstone",
+      "test_chat_assistant",
+      "test_integration",
+      "test_architecture",
+      "test_implementation_correctness",
+      "test_performance_analysis",
+      "test_code_quality"
+    ],
+    "timeout_seconds": 500,
+    "memory_limit_mb": 3024,
+    "gpu_enabled": true,
+    "allowed_imports": [
+      "warnings",
+      "numpy",
+      "pandas",
+      "matplotlib",
+      "sklearn",
+      "os",
+      "sys"
+    ]
+  },
+  "submission_requirements": {
+    "format": "jupyter_notebook",
+    "filename": "20_capstone_day1_solution.ipynb",
+    "max_file_size_mb": 150,
+    "required_sections": [
+      "Part 1: Capstone",
+      "Part 2: Chat Assistant",
+      "Part 3: Integration",
+      "Part 4: Architecture"
+    ]
+  },
+  "instructor_notes": {
+    "key_concepts": [
+      "capstone",
+      "chat assistant",
+      "integration",
+      "architecture"
+    ],
+    "common_mistakes": [
+      "Insufficient understanding of core concepts",
+      "Poor implementation practices",
+      "Inadequate testing and validation"
+    ],
+    "grading_focus": [
+      "Conceptual understanding",
+      "Implementation quality",
+      "Analysis depth"
+    ]
+  }
+}

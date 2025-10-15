@@ -1,0 +1,120 @@
+{
+  "assignment_id": "33_mcp_design",
+  "title": "MCP: Block Design, FastAPI + Context Models",
+  "description": "Comprehensive assignment covering mcp, block design, fastapi, context models",
+  "course": "Machine Learning Specialization",
+  "module": "Module 8: Advanced Infrastructure",
+  "difficulty": "Expert",
+  "estimated_hours": 20,
+  "due_date": "2025-04-30T23:59:59Z",
+  "total_points": 140,
+  "learning_objectives": [
+    "Master mcp",
+    "Master block design",
+    "Master fastapi",
+    "Apply theoretical knowledge to practical problems",
+    "Develop production-ready implementations",
+    "Analyze and optimize performance"
+  ],
+  "datasets": [
+    {
+      "name": "33_mcp_design_primary",
+      "path": "../datasets/33_mcp_design_data.csv",
+      "description": "Primary dataset for MCP: Block Design, FastAPI + Context Models"
+    }
+  ],
+  "required_libraries": [
+    "scikit-learn>=1.0.0",
+    "pandas>=1.3.0",
+    "numpy>=1.21.0",
+    "websockets>=11.0.0",
+    "uvicorn>=0.24.0",
+    "matplotlib>=3.4.0",
+    "fastapi>=0.104.0",
+    "redis>=4.5.0"
+  ],
+  "grading_criteria": {
+    "architecture": {
+      "weight": 25,
+      "tests": {
+        "system_design": 15,
+        "scalability": 10
+      }
+    },
+    "implementation": {
+      "weight": 40,
+      "tests": {
+        "complex_implementation": 25,
+        "performance": 15
+      }
+    },
+    "innovation": {
+      "weight": 20,
+      "tests": {
+        "novel_approaches": 12,
+        "optimization": 8
+      }
+    },
+    "deployment": {
+      "weight": 15,
+      "tests": {
+        "production_deployment": 15
+      }
+    }
+  },
+  "auto_grader_config": {
+    "test_functions": [
+      "test_mcp",
+      "test_block_design",
+      "test_fastapi",
+      "test_context_models",
+      "test_implementation_correctness",
+      "test_performance_analysis",
+      "test_code_quality"
+    ],
+    "timeout_seconds": 500,
+    "memory_limit_mb": 3024,
+    "gpu_enabled": true,
+    "allowed_imports": [
+      "warnings",
+      "uvicorn",
+      "numpy",
+      "pandas",
+      "fastapi",
+      "matplotlib",
+      "sklearn",
+      "os",
+      "sys",
+      "pydantic"
+    ]
+  },
+  "submission_requirements": {
+    "format": "jupyter_notebook",
+    "filename": "33_mcp_design_solution.ipynb",
+    "max_file_size_mb": 150,
+    "required_sections": [
+      "Part 1: Mcp",
+      "Part 2: Block Design",
+      "Part 3: Fastapi",
+      "Part 4: Context Models"
+    ]
+  },
+  "instructor_notes": {
+    "key_concepts": [
+      "mcp",
+      "block design",
+      "fastapi",
+      "context models"
+    ],
+    "common_mistakes": [
+      "Insufficient understanding of core concepts",
+      "Poor implementation practices",
+      "Inadequate testing and validation"
+    ],
+    "grading_focus": [
+      "Conceptual understanding",
+      "Implementation quality",
+      "Analysis depth"
+    ]
+  }
+}

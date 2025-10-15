@@ -1,0 +1,112 @@
+{
+  "assignment_id": "24_langchain_agents",
+  "title": "LangChain Labs: Agent with Tools + Memory",
+  "description": "Comprehensive assignment covering langchain agents, tool use, memory management, workflows",
+  "course": "Machine Learning Specialization",
+  "module": "Module 6: Azure & LangChain",
+  "difficulty": "Advanced",
+  "estimated_hours": 14,
+  "due_date": "2025-04-30T23:59:59Z",
+  "total_points": 110,
+  "learning_objectives": [
+    "Master langchain agents",
+    "Master tool use",
+    "Master memory management",
+    "Apply theoretical knowledge to practical problems",
+    "Develop production-ready implementations",
+    "Analyze and optimize performance"
+  ],
+  "datasets": [
+    {
+      "name": "24_langchain_agents_primary",
+      "path": "../datasets/24_langchain_agents_data.csv",
+      "description": "Primary dataset for LangChain Labs: Agent with Tools + Memory"
+    }
+  ],
+  "required_libraries": [
+    "scikit-learn>=1.0.0",
+    "langchain>=0.1.0",
+    "openai>=1.0.0",
+    "pandas>=1.3.0",
+    "numpy>=1.21.0",
+    "matplotlib>=3.4.0"
+  ],
+  "grading_criteria": {
+    "implementation": {
+      "weight": 50,
+      "tests": {
+        "advanced_techniques": 25,
+        "integration": 15,
+        "optimization": 10
+      }
+    },
+    "analysis": {
+      "weight": 35,
+      "tests": {
+        "deep_analysis": 20,
+        "innovation": 15
+      }
+    },
+    "deployment": {
+      "weight": 15,
+      "tests": {
+        "production_ready": 15
+      }
+    }
+  },
+  "auto_grader_config": {
+    "test_functions": [
+      "test_langchain_agents",
+      "test_tool_use",
+      "test_memory_management",
+      "test_workflows",
+      "test_implementation_correctness",
+      "test_performance_analysis",
+      "test_code_quality"
+    ],
+    "timeout_seconds": 440,
+    "memory_limit_mb": 2424,
+    "gpu_enabled": true,
+    "allowed_imports": [
+      "warnings",
+      "numpy",
+      "pandas",
+      "openai",
+      "anthropic",
+      "matplotlib",
+      "sklearn",
+      "os",
+      "sys",
+      "langchain"
+    ]
+  },
+  "submission_requirements": {
+    "format": "jupyter_notebook",
+    "filename": "24_langchain_agents_solution.ipynb",
+    "max_file_size_mb": 120,
+    "required_sections": [
+      "Part 1: Langchain Agents",
+      "Part 2: Tool Use",
+      "Part 3: Memory Management",
+      "Part 4: Workflows"
+    ]
+  },
+  "instructor_notes": {
+    "key_concepts": [
+      "langchain agents",
+      "tool use",
+      "memory management",
+      "workflows"
+    ],
+    "common_mistakes": [
+      "Insufficient understanding of core concepts",
+      "Poor implementation practices",
+      "Inadequate testing and validation"
+    ],
+    "grading_focus": [
+      "Conceptual understanding",
+      "Implementation quality",
+      "Analysis depth"
+    ]
+  }
+}

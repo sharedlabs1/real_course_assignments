@@ -1,0 +1,112 @@
+{
+  "assignment_id": "19_model_deployment",
+  "title": "Model Deployment: FastAPI & ModelOps Pipeline",
+  "description": "Comprehensive assignment covering deployment, fastapi, mlops, pipelines",
+  "course": "Machine Learning Specialization",
+  "module": "Module 5: Model Deployment & Capstone",
+  "difficulty": "Advanced",
+  "estimated_hours": 14,
+  "due_date": "2025-04-30T23:59:59Z",
+  "total_points": 110,
+  "learning_objectives": [
+    "Master deployment",
+    "Master fastapi",
+    "Master mlops",
+    "Apply theoretical knowledge to practical problems",
+    "Develop production-ready implementations",
+    "Analyze and optimize performance"
+  ],
+  "datasets": [
+    {
+      "name": "19_model_deployment_primary",
+      "path": "../datasets/19_model_deployment_data.csv",
+      "description": "Primary dataset for Model Deployment: FastAPI & ModelOps Pipeline"
+    }
+  ],
+  "required_libraries": [
+    "scikit-learn>=1.0.0",
+    "pandas>=1.3.0",
+    "numpy>=1.21.0",
+    "uvicorn>=0.24.0",
+    "matplotlib>=3.4.0",
+    "fastapi>=0.104.0"
+  ],
+  "grading_criteria": {
+    "implementation": {
+      "weight": 50,
+      "tests": {
+        "advanced_techniques": 25,
+        "integration": 15,
+        "optimization": 10
+      }
+    },
+    "analysis": {
+      "weight": 35,
+      "tests": {
+        "deep_analysis": 20,
+        "innovation": 15
+      }
+    },
+    "deployment": {
+      "weight": 15,
+      "tests": {
+        "production_ready": 15
+      }
+    }
+  },
+  "auto_grader_config": {
+    "test_functions": [
+      "test_deployment",
+      "test_fastapi",
+      "test_mlops",
+      "test_pipelines",
+      "test_implementation_correctness",
+      "test_performance_analysis",
+      "test_code_quality"
+    ],
+    "timeout_seconds": 440,
+    "memory_limit_mb": 2424,
+    "gpu_enabled": true,
+    "allowed_imports": [
+      "warnings",
+      "uvicorn",
+      "numpy",
+      "pandas",
+      "fastapi",
+      "matplotlib",
+      "sklearn",
+      "os",
+      "sys",
+      "pydantic"
+    ]
+  },
+  "submission_requirements": {
+    "format": "jupyter_notebook",
+    "filename": "19_model_deployment_solution.ipynb",
+    "max_file_size_mb": 120,
+    "required_sections": [
+      "Part 1: Deployment",
+      "Part 2: Fastapi",
+      "Part 3: Mlops",
+      "Part 4: Pipelines"
+    ]
+  },
+  "instructor_notes": {
+    "key_concepts": [
+      "deployment",
+      "fastapi",
+      "mlops",
+      "pipelines"
+    ],
+    "common_mistakes": [
+      "Insufficient understanding of core concepts",
+      "Poor implementation practices",
+      "Inadequate testing and validation"
+    ],
+    "grading_focus": [
+      "Conceptual understanding",
+      "Implementation quality",
+      "Analysis depth"
+    ]
+  }
+}

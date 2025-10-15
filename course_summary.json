@@ -1,0 +1,54 @@
+{
+  "course": "Machine Learning Specialization",
+  "total_assignments": 34,
+  "total_hours": 476,
+  "total_points": 3850,
+  "modules": {
+    "Module 1: ML Foundations": {
+      "count": 7,
+      "hours": 76,
+      "points": 720
+    },
+    "Module 2: Deep Learning Architectures": {
+      "count": 3,
+      "hours": 42,
+      "points": 330
+    },
+    "Module 3: Natural Language Processing": {
+      "count": 4,
+      "hours": 52,
+      "points": 430
+    },
+    "Module 4: Data Engineering & LLMs": {
+      "count": 4,
+      "hours": 56,
+      "points": 450
+    },
+    "Module 5: Model Deployment & Capstone": {
+      "count": 3,
+      "hours": 54,
+      "points": 410
+    },
+    "Module 6: Azure & LangChain": {
+      "count": 3,
+      "hours": 38,
+      "points": 320
+    },
+    "Module 7: Multi-Agent Systems & RAG": {
+      "count": 5,
+      "hours": 70,
+      "points": 550
+    },
+    "Module 8: Advanced Infrastructure": {
+      "count": 5,
+      "hours": 88,
+      "points": 640
+    }
+  },
+  "difficulty_distribution": {
+    "Beginner": 2,
+    "Intermediate": 9,
+    "Advanced": 12,
+    "Expert": 11
+  }
+}

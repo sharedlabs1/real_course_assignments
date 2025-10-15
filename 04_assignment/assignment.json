@@ -1,0 +1,108 @@
+{
+  "assignment_id": "04_backpropagation",
+  "title": "Backpropagation, Loss Functions, Optimizers",
+  "description": "Comprehensive assignment covering backpropagation, gradient descent, loss functions, optimization",
+  "course": "Machine Learning Specialization",
+  "module": "Module 1: ML Foundations",
+  "difficulty": "Intermediate",
+  "estimated_hours": 12,
+  "due_date": "2025-04-30T23:59:59Z",
+  "total_points": 100,
+  "learning_objectives": [
+    "Master backpropagation",
+    "Master gradient descent",
+    "Master loss functions",
+    "Apply theoretical knowledge to practical problems",
+    "Develop production-ready implementations",
+    "Analyze and optimize performance"
+  ],
+  "datasets": [
+    {
+      "name": "04_backpropagation_primary",
+      "path": "../datasets/04_backpropagation_data.csv",
+      "description": "Primary dataset for Backpropagation, Loss Functions, Optimizers"
+    }
+  ],
+  "required_libraries": [
+    "pandas>=1.3.0",
+    "numpy>=1.21.0",
+    "scikit-learn>=1.0.0",
+    "matplotlib>=3.4.0"
+  ],
+  "grading_criteria": {
+    "implementation": {
+      "weight": 55,
+      "tests": {
+        "algorithm_implementation": 25,
+        "optimization": 15,
+        "testing": 15
+      }
+    },
+    "analysis": {
+      "weight": 30,
+      "tests": {
+        "performance_analysis": 15,
+        "comparison": 15
+      }
+    },
+    "code_quality": {
+      "weight": 15,
+      "tests": {
+        "documentation": 8,
+        "structure": 7
+      }
+    }
+  },
+  "auto_grader_config": {
+    "test_functions": [
+      "test_backpropagation",
+      "test_gradient_descent",
+      "test_loss_functions",
+      "test_optimization",
+      "test_implementation_correctness",
+      "test_performance_analysis",
+      "test_code_quality"
+    ],
+    "timeout_seconds": 420,
+    "memory_limit_mb": 2224,
+    "gpu_enabled": false,
+    "allowed_imports": [
+      "warnings",
+      "numpy",
+      "pandas",
+      "matplotlib",
+      "sklearn",
+      "os",
+      "sys"
+    ]
+  },
+  "submission_requirements": {
+    "format": "jupyter_notebook",
+    "filename": "04_backpropagation_solution.ipynb",
+    "max_file_size_mb": 110,
+    "required_sections": [
+      "Part 1: Backpropagation",
+      "Part 2: Gradient Descent",
+      "Part 3: Loss Functions",
+      "Part 4: Optimization"
+    ]
+  },
+  "instructor_notes": {
+    "key_concepts": [
+      "backpropagation",
+      "gradient descent",
+      "loss functions",
+      "optimization"
+    ],
+    "common_mistakes": [
+      "Insufficient understanding of core concepts",
+      "Poor implementation practices",
+      "Inadequate testing and validation"
+    ],
+    "grading_focus": [
+      "Conceptual understanding",
+      "Implementation quality",
+      "Analysis depth"
+    ]
+  }
+}

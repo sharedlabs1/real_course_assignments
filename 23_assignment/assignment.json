@@ -1,0 +1,112 @@
+{
+  "assignment_id": "23_langchain_basics",
+  "title": "LangChain Basics: Tools, Memory, Agents",
+  "description": "Comprehensive assignment covering langchain, agents, tools, memory",
+  "course": "Machine Learning Specialization",
+  "module": "Module 6: Azure & LangChain",
+  "difficulty": "Advanced",
+  "estimated_hours": 12,
+  "due_date": "2025-04-30T23:59:59Z",
+  "total_points": 100,
+  "learning_objectives": [
+    "Master langchain",
+    "Master agents",
+    "Master tools",
+    "Apply theoretical knowledge to practical problems",
+    "Develop production-ready implementations",
+    "Analyze and optimize performance"
+  ],
+  "datasets": [
+    {
+      "name": "23_langchain_basics_primary",
+      "path": "../datasets/23_langchain_basics_data.csv",
+      "description": "Primary dataset for LangChain Basics: Tools, Memory, Agents"
+    }
+  ],
+  "required_libraries": [
+    "scikit-learn>=1.0.0",
+    "langchain>=0.1.0",
+    "openai>=1.0.0",
+    "pandas>=1.3.0",
+    "numpy>=1.21.0",
+    "matplotlib>=3.4.0"
+  ],
+  "grading_criteria": {
+    "implementation": {
+      "weight": 50,
+      "tests": {
+        "advanced_techniques": 25,
+        "integration": 15,
+        "optimization": 10
+      }
+    },
+    "analysis": {
+      "weight": 35,
+      "tests": {
+        "deep_analysis": 20,
+        "innovation": 15
+      }
+    },
+    "deployment": {
+      "weight": 15,
+      "tests": {
+        "production_ready": 15
+      }
+    }
+  },
+  "auto_grader_config": {
+    "test_functions": [
+      "test_langchain",
+      "test_agents",
+      "test_tools",
+      "test_memory",
+      "test_implementation_correctness",
+      "test_performance_analysis",
+      "test_code_quality"
+    ],
+    "timeout_seconds": 420,
+    "memory_limit_mb": 2224,
+    "gpu_enabled": true,
+    "allowed_imports": [
+      "warnings",
+      "numpy",
+      "pandas",
+      "openai",
+      "anthropic",
+      "matplotlib",
+      "sklearn",
+      "os",
+      "sys",
+      "langchain"
+    ]
+  },
+  "submission_requirements": {
+    "format": "jupyter_notebook",
+    "filename": "23_langchain_basics_solution.ipynb",
+    "max_file_size_mb": 110,
+    "required_sections": [
+      "Part 1: Langchain",
+      "Part 2: Agents",
+      "Part 3: Tools",
+      "Part 4: Memory"
+    ]
+  },
+  "instructor_notes": {
+    "key_concepts": [
+      "langchain",
+      "agents",
+      "tools",
+      "memory"
+    ],
+    "common_mistakes": [
+      "Insufficient understanding of core concepts",
+      "Poor implementation practices",
+      "Inadequate testing and validation"
+    ],
+    "grading_focus": [
+      "Conceptual understanding",
+      "Implementation quality",
+      "Analysis depth"
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "assignment_id": "11_nlp_basics",
+  "title": "NLP Basics: Tokenization, Embeddings",
+  "description": "Comprehensive assignment covering tokenization, embeddings, word2vec, preprocessing",
+  "course": "Machine Learning Specialization",
+  "module": "Module 3: Natural Language Processing",
+  "difficulty": "Intermediate",
+  "estimated_hours": 10,
+  "due_date": "2025-04-30T23:59:59Z",
+  "total_points": 100,
+  "learning_objectives": [
+    "Master tokenization",
+    "Master embeddings",
+    "Master word2vec",
+    "Apply theoretical knowledge to practical problems",
+    "Develop production-ready implementations",
+    "Analyze and optimize performance"
+  ],
+  "datasets": [
+    {
+      "name": "11_nlp_basics_primary",
+      "path": "../datasets/11_nlp_basics_data.csv",
+      "description": "Primary dataset for NLP Basics: Tokenization, Embeddings"
+    }
+  ],
+  "required_libraries": [
+    "pandas>=1.3.0",
+    "numpy>=1.21.0",
+    "scikit-learn>=1.0.0",
+    "matplotlib>=3.4.0"
+  ],
+  "grading_criteria": {
+    "implementation": {
+      "weight": 55,
+      "tests": {
+        "algorithm_implementation": 25,
+        "optimization": 15,
+        "testing": 15
+      }
+    },
+    "analysis": {
+      "weight": 30,
+      "tests": {
+        "performance_analysis": 15,
+        "comparison": 15
+      }
+    },
+    "code_quality": {
+      "weight": 15,
+      "tests": {
+        "documentation": 8,
+        "structure": 7
+      }
+    }
+  },
+  "auto_grader_config": {
+    "test_functions": [
+      "test_tokenization",
+      "test_embeddings",
+      "test_word2vec",
+      "test_preprocessing",
+      "test_implementation_correctness",
+      "test_performance_analysis",
+      "test_code_quality"
+    ],
+    "timeout_seconds": 400,
+    "memory_limit_mb": 2024,
+    "gpu_enabled": false,
+    "allowed_imports": [
+      "warnings",
+      "numpy",
+      "pandas",
+      "matplotlib",
+      "sklearn",
+      "os",
+      "sys"
+    ]
+  },
+  "submission_requirements": {
+    "format": "jupyter_notebook",
+    "filename": "11_nlp_basics_solution.ipynb",
+    "max_file_size_mb": 100,
+    "required_sections": [
+      "Part 1: Tokenization",
+      "Part 2: Embeddings",
+      "Part 3: Word2Vec",
+      "Part 4: Preprocessing"
+    ]
+  },
+  "instructor_notes": {
+    "key_concepts": [
+      "tokenization",
+      "embeddings",
+      "word2vec",
+      "preprocessing"
+    ],
+    "common_mistakes": [
+      "Insufficient understanding of core concepts",
+      "Poor implementation practices",
+      "Inadequate testing and validation"
+    ],
+    "grading_focus": [
+      "Conceptual understanding",
+      "Implementation quality",
+      "Analysis depth"
+    ]
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "assignment_id": "21_capstone_day2",
+  "title": "CAPSTONE 1: Chat Assistant (Day 2)",
+  "description": "Comprehensive assignment covering capstone, deployment, testing, optimization",
+  "course": "Machine Learning Specialization",
+  "module": "Module 5: Model Deployment & Capstone",
+  "difficulty": "Expert",
+  "estimated_hours": 20,
+  "due_date": "2025-04-30T23:59:59Z",
+  "total_points": 150,
+  "learning_objectives": [
+    "Master capstone",
+    "Master deployment",
+    "Master testing",
+    "Apply theoretical knowledge to practical problems",
+    "Develop production-ready implementations",
+    "Analyze and optimize performance"
+  ],
+  "datasets": [
+    {
+      "name": "21_capstone_day2_primary",
+      "path": "../datasets/21_capstone_day2_data.csv",
+      "description": "Primary dataset for CAPSTONE 1: Chat Assistant (Day 2)"
+    }
+  ],
+  "required_libraries": [
+    "pandas>=1.3.0",
+    "numpy>=1.21.0",
+    "scikit-learn>=1.0.0",
+    "matplotlib>=3.4.0"
+  ],
+  "grading_criteria": {
+    "architecture": {
+      "weight": 25,
+      "tests": {
+        "system_design": 15,
+        "scalability": 10
+      }
+    },
+    "implementation": {
+      "weight": 40,
+      "tests": {
+        "complex_implementation": 25,
+        "performance": 15
+      }
+    },
+    "innovation": {
+      "weight": 20,
+      "tests": {
+        "novel_approaches": 12,
+        "optimization": 8
+      }
+    },
+    "deployment": {
+      "weight": 15,
+      "tests": {
+        "production_deployment": 15
+      }
+    }
+  },
+  "auto_grader_config": {
+    "test_functions": [
+      "test_capstone",
+      "test_deployment",
+      "test_testing",
+      "test_optimization",
+      "test_implementation_correctness",
+      "test_performance_analysis",
+      "test_code_quality"
+    ],
+    "timeout_seconds": 500,
+    "memory_limit_mb": 3024,
+    "gpu_enabled": true,
+    "allowed_imports": [
+      "warnings",
+      "numpy",
+      "pandas",
+      "matplotlib",
+      "sklearn",
+      "os",
+      "sys"
+    ]
+  },
+  "submission_requirements": {
+    "format": "jupyter_notebook",
+    "filename": "21_capstone_day2_solution.ipynb",
+    "max_file_size_mb": 150,
+    "required_sections": [
+      "Part 1: Capstone",
+      "Part 2: Deployment",
+      "Part 3: Testing",
+      "Part 4: Optimization"
+    ]
+  },
+  "instructor_notes": {
+    "key_concepts": [
+      "capstone",
+      "deployment",
+      "testing",
+      "optimization"
+    ],
+    "common_mistakes": [
+      "Insufficient understanding of core concepts",
+      "Poor implementation practices",
+      "Inadequate testing and validation"
+    ],
+    "grading_focus": [
+      "Conceptual understanding",
+      "Implementation quality",
+      "Analysis depth"
+    ]
+  }
+}

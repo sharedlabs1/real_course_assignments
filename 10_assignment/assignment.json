@@ -1,0 +1,107 @@
+{
+  "assignment_id": "10_cnn_lstm_classifier",
+  "title": "Build CNN/LSTM Classifier + Loss Comparison",
+  "description": "Comprehensive assignment covering implementation, classification, loss functions, comparison",
+  "course": "Machine Learning Specialization",
+  "module": "Module 2: Deep Learning Architectures",
+  "difficulty": "Advanced",
+  "estimated_hours": 16,
+  "due_date": "2025-04-30T23:59:59Z",
+  "total_points": 120,
+  "learning_objectives": [
+    "Master implementation",
+    "Master classification",
+    "Master loss functions",
+    "Apply theoretical knowledge to practical problems",
+    "Develop production-ready implementations",
+    "Analyze and optimize performance"
+  ],
+  "datasets": [
+    {
+      "name": "10_cnn_lstm_classifier_primary",
+      "path": "../datasets/10_cnn_lstm_classifier_data.csv",
+      "description": "Primary dataset for Build CNN/LSTM Classifier + Loss Comparison"
+    }
+  ],
+  "required_libraries": [
+    "pandas>=1.3.0",
+    "numpy>=1.21.0",
+    "scikit-learn>=1.0.0",
+    "matplotlib>=3.4.0"
+  ],
+  "grading_criteria": {
+    "implementation": {
+      "weight": 50,
+      "tests": {
+        "advanced_techniques": 25,
+        "integration": 15,
+        "optimization": 10
+      }
+    },
+    "analysis": {
+      "weight": 35,
+      "tests": {
+        "deep_analysis": 20,
+        "innovation": 15
+      }
+    },
+    "deployment": {
+      "weight": 15,
+      "tests": {
+        "production_ready": 15
+      }
+    }
+  },
+  "auto_grader_config": {
+    "test_functions": [
+      "test_implementation",
+      "test_classification",
+      "test_loss_functions",
+      "test_comparison",
+      "test_implementation_correctness",
+      "test_performance_analysis",
+      "test_code_quality"
+    ],
+    "timeout_seconds": 460,
+    "memory_limit_mb": 2624,
+    "gpu_enabled": true,
+    "allowed_imports": [
+      "warnings",
+      "numpy",
+      "pandas",
+      "matplotlib",
+      "sklearn",
+      "os",
+      "sys"
+    ]
+  },
+  "submission_requirements": {
+    "format": "jupyter_notebook",
+    "filename": "10_cnn_lstm_classifier_solution.ipynb",
+    "max_file_size_mb": 130,
+    "required_sections": [
+      "Part 1: Implementation",
+      "Part 2: Classification",
+      "Part 3: Loss Functions",
+      "Part 4: Comparison"
+    ]
+  },
+  "instructor_notes": {
+    "key_concepts": [
+      "implementation",
+      "classification",
+      "loss functions",
+      "comparison"
+    ],
+    "common_mistakes": [
+      "Insufficient understanding of core concepts",
+      "Poor implementation practices",
+      "Inadequate testing and validation"
+    ],
+    "grading_focus": [
+      "Conceptual understanding",
+      "Implementation quality",
+      "Analysis depth"
+    ]
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "assignment_id": "18_llm_finetuning",
+  "title": "Compress + Finetune LLM on IT Tickets (MiniProj)",
+  "description": "Comprehensive assignment covering llm fine-tuning, compression, domain adaptation, project",
+  "course": "Machine Learning Specialization",
+  "module": "Module 4: Data Engineering & LLMs",
+  "difficulty": "Expert",
+  "estimated_hours": 18,
+  "due_date": "2025-04-30T23:59:59Z",
+  "total_points": 130,
+  "learning_objectives": [
+    "Master llm fine-tuning",
+    "Master compression",
+    "Master domain adaptation",
+    "Apply theoretical knowledge to practical problems",
+    "Develop production-ready implementations",
+    "Analyze and optimize performance"
+  ],
+  "datasets": [
+    {
+      "name": "18_llm_finetuning_primary",
+      "path": "../datasets/18_llm_finetuning_data.csv",
+      "description": "Primary dataset for Compress + Finetune LLM on IT Tickets (MiniProj)"
+    }
+  ],
+  "required_libraries": [
+    "pandas>=1.3.0",
+    "numpy>=1.21.0",
+    "scikit-learn>=1.0.0",
+    "matplotlib>=3.4.0"
+  ],
+  "grading_criteria": {
+    "architecture": {
+      "weight": 25,
+      "tests": {
+        "system_design": 15,
+        "scalability": 10
+      }
+    },
+    "implementation": {
+      "weight": 40,
+      "tests": {
+        "complex_implementation": 25,
+        "performance": 15
+      }
+    },
+    "innovation": {
+      "weight": 20,
+      "tests": {
+        "novel_approaches": 12,
+        "optimization": 8
+      }
+    },
+    "deployment": {
+      "weight": 15,
+      "tests": {
+        "production_deployment": 15
+      }
+    }
+  },
+  "auto_grader_config": {
+    "test_functions": [
+      "test_llm_fine_tuning",
+      "test_compression",
+      "test_domain_adaptation",
+      "test_project",
+      "test_implementation_correctness",
+      "test_performance_analysis",
+      "test_code_quality"
+    ],
+    "timeout_seconds": 480,
+    "memory_limit_mb": 2824,
+    "gpu_enabled": true,
+    "allowed_imports": [
+      "warnings",
+      "numpy",
+      "pandas",
+      "matplotlib",
+      "sklearn",
+      "os",
+      "sys"
+    ]
+  },
+  "submission_requirements": {
+    "format": "jupyter_notebook",
+    "filename": "18_llm_finetuning_solution.ipynb",
+    "max_file_size_mb": 140,
+    "required_sections": [
+      "Part 1: Llm Fine-Tuning",
+      "Part 2: Compression",
+      "Part 3: Domain Adaptation",
+      "Part 4: Project"
+    ]
+  },
+  "instructor_notes": {
+    "key_concepts": [
+      "llm fine-tuning",
+      "compression",
+      "domain adaptation",
+      "project"
+    ],
+    "common_mistakes": [
+      "Insufficient understanding of core concepts",
+      "Poor implementation practices",
+      "Inadequate testing and validation"
+    ],
+    "grading_focus": [
+      "Conceptual understanding",
+      "Implementation quality",
+      "Analysis depth"
+    ]
+  }
+}

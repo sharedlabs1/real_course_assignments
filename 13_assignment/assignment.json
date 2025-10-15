@@ -1,0 +1,107 @@
+{
+  "assignment_id": "13_transformers",
+  "title": "Transformers: BERT, GPT, Self-Attention",
+  "description": "Comprehensive assignment covering transformers, bert, gpt, attention mechanisms",
+  "course": "Machine Learning Specialization",
+  "module": "Module 3: Natural Language Processing",
+  "difficulty": "Advanced",
+  "estimated_hours": 14,
+  "due_date": "2025-04-30T23:59:59Z",
+  "total_points": 110,
+  "learning_objectives": [
+    "Master transformers",
+    "Master bert",
+    "Master gpt",
+    "Apply theoretical knowledge to practical problems",
+    "Develop production-ready implementations",
+    "Analyze and optimize performance"
+  ],
+  "datasets": [
+    {
+      "name": "13_transformers_primary",
+      "path": "../datasets/13_transformers_data.csv",
+      "description": "Primary dataset for Transformers: BERT, GPT, Self-Attention"
+    }
+  ],
+  "required_libraries": [
+    "pandas>=1.3.0",
+    "numpy>=1.21.0",
+    "scikit-learn>=1.0.0",
+    "matplotlib>=3.4.0"
+  ],
+  "grading_criteria": {
+    "implementation": {
+      "weight": 50,
+      "tests": {
+        "advanced_techniques": 25,
+        "integration": 15,
+        "optimization": 10
+      }
+    },
+    "analysis": {
+      "weight": 35,
+      "tests": {
+        "deep_analysis": 20,
+        "innovation": 15
+      }
+    },
+    "deployment": {
+      "weight": 15,
+      "tests": {
+        "production_ready": 15
+      }
+    }
+  },
+  "auto_grader_config": {
+    "test_functions": [
+      "test_transformers",
+      "test_bert",
+      "test_gpt",
+      "test_attention_mechanisms",
+      "test_implementation_correctness",
+      "test_performance_analysis",
+      "test_code_quality"
+    ],
+    "timeout_seconds": 440,
+    "memory_limit_mb": 2424,
+    "gpu_enabled": true,
+    "allowed_imports": [
+      "warnings",
+      "numpy",
+      "pandas",
+      "matplotlib",
+      "sklearn",
+      "os",
+      "sys"
+    ]
+  },
+  "submission_requirements": {
+    "format": "jupyter_notebook",
+    "filename": "13_transformers_solution.ipynb",
+    "max_file_size_mb": 120,
+    "required_sections": [
+      "Part 1: Transformers",
+      "Part 2: Bert",
+      "Part 3: Gpt",
+      "Part 4: Attention Mechanisms"
+    ]
+  },
+  "instructor_notes": {
+    "key_concepts": [
+      "transformers",
+      "bert",
+      "gpt",
+      "attention mechanisms"
+    ],
+    "common_mistakes": [
+      "Insufficient understanding of core concepts",
+      "Poor implementation practices",
+      "Inadequate testing and validation"
+    ],
+    "grading_focus": [
+      "Conceptual understanding",
+      "Implementation quality",
+      "Analysis depth"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+name: Auto-Grade Assignment
+on:
+  push:
+    paths: ['assignments/*/submissions/**']
+  workflow_dispatch:
+
+jobs:
+  auto-grade:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - uses: actions/setup-python@v4
+      with:
+        python-version: '3.11'
+    - run: |
+        pip install -r requirements.txt
+        python test_cases/auto_grader.py assignment.json

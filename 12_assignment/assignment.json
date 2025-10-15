@@ -1,0 +1,108 @@
+{
+  "assignment_id": "12_nlp_sentiment",
+  "title": "NLP Labs: Sentiment Analysis + Preprocessing",
+  "description": "Comprehensive assignment covering sentiment analysis, text preprocessing, feature extraction, classification",
+  "course": "Machine Learning Specialization",
+  "module": "Module 3: Natural Language Processing",
+  "difficulty": "Intermediate",
+  "estimated_hours": 12,
+  "due_date": "2025-04-30T23:59:59Z",
+  "total_points": 100,
+  "learning_objectives": [
+    "Master sentiment analysis",
+    "Master text preprocessing",
+    "Master feature extraction",
+    "Apply theoretical knowledge to practical problems",
+    "Develop production-ready implementations",
+    "Analyze and optimize performance"
+  ],
+  "datasets": [
+    {
+      "name": "12_nlp_sentiment_primary",
+      "path": "../datasets/12_nlp_sentiment_data.csv",
+      "description": "Primary dataset for NLP Labs: Sentiment Analysis + Preprocessing"
+    }
+  ],
+  "required_libraries": [
+    "pandas>=1.3.0",
+    "numpy>=1.21.0",
+    "scikit-learn>=1.0.0",
+    "matplotlib>=3.4.0"
+  ],
+  "grading_criteria": {
+    "implementation": {
+      "weight": 55,
+      "tests": {
+        "algorithm_implementation": 25,
+        "optimization": 15,
+        "testing": 15
+      }
+    },
+    "analysis": {
+      "weight": 30,
+      "tests": {
+        "performance_analysis": 15,
+        "comparison": 15
+      }
+    },
+    "code_quality": {
+      "weight": 15,
+      "tests": {
+        "documentation": 8,
+        "structure": 7
+      }
+    }
+  },
+  "auto_grader_config": {
+    "test_functions": [
+      "test_sentiment_analysis",
+      "test_text_preprocessing",
+      "test_feature_extraction",
+      "test_classification",
+      "test_implementation_correctness",
+      "test_performance_analysis",
+      "test_code_quality"
+    ],
+    "timeout_seconds": 420,
+    "memory_limit_mb": 2224,
+    "gpu_enabled": false,
+    "allowed_imports": [
+      "warnings",
+      "numpy",
+      "pandas",
+      "matplotlib",
+      "sklearn",
+      "os",
+      "sys"
+    ]
+  },
+  "submission_requirements": {
+    "format": "jupyter_notebook",
+    "filename": "12_nlp_sentiment_solution.ipynb",
+    "max_file_size_mb": 110,
+    "required_sections": [
+      "Part 1: Sentiment Analysis",
+      "Part 2: Text Preprocessing",
+      "Part 3: Feature Extraction",
+      "Part 4: Classification"
+    ]
+  },
+  "instructor_notes": {
+    "key_concepts": [
+      "sentiment analysis",
+      "text preprocessing",
+      "feature extraction",
+      "classification"
+    ],
+    "common_mistakes": [
+      "Insufficient understanding of core concepts",
+      "Poor implementation practices",
+      "Inadequate testing and validation"
+    ],
+    "grading_focus": [
+      "Conceptual understanding",
+      "Implementation quality",
+      "Analysis depth"
+    ]
+  }
+}
